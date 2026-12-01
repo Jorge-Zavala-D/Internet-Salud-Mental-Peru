@@ -2,6 +2,16 @@
 
 Record shareable summaries here at each handoff. Keep personal paths, unpublished decisions, and restricted evidence in the authorized private locations.
 
+## 1 December 2026 — PRONATEL evidence and next decisions
+
+- The December documentary audit recovered signed EPAD contracts, effective roster changes and evidence of site-level implementation barriers. The support packet in the project Dropbox records source vintages, public retrieval receipts, locality crosswalks, and outcome-free Stata checks against the frozen 27 November integration snapshot. The audit has not been incorporated into the production datasets.
+- Original standalone EPAD in Cajamarca, Tumbes and Piura is the first records-retrieval priority. Junín and Amazonas base are the regional priorities. Each regional benchmark had five interviews whose entire possible 14-day recall window fit within its calendar period. Both still lack a verified pair of comparable venues where one offered ordinary public access while the other was eligible and waiting for the same offer. Neither has a verified set of independently timed rollout groups. Keep later EPAD successor phases separate from first access.
+- For the 3 December coauthor assessment, review a descriptive venue chronology separately from any causal design decision. Data will perform the 4 December check for new or changed public records. Give priority to signed local opening and waiting histories, named annexes, and records explaining how rollout order was determined. Jorge and Aurelia decide which remaining records to request. Effect estimation stays on hold pending documented comparable service intervals, defensible timing variation, and adequate ENDES support.
+
+## 27 November 2026 — ENDES–PRONATEL descriptive workflow
+
+- The regional PRONATEL workbook was integrated into data preparation. The tracked descriptive workflow joins the prepared sources on approved exact locality codes and keeps the full ENDES respondent-wave file. It produces aggregate exhibits on merge and milestone coverage, survey support and sensitivity, and named venues. The source-specific preparation stages and historical Stage 02 replays remain separately runnable.
+
 ## 21 November 2026 — ENDES checkpoint and PRONATEL preparation
 
 - The candidate main ENDES series is **2016–2025**. Keep **2015 for sensitivity analysis** using the approved strict linkage rule (2,157 eligible interviews). The 2013 and 2014 rounds are outside the locality analysis. Keep the frozen seven- and nine-wave Stage 02 replays separately identifiable.
